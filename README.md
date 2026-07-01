@@ -1,3 +1,3 @@
-# Split large Claude code outputs into manageable files | מפצל קוד
-
-MIT © 2026 [David Patlas](https://github.com/DavidPatlas-AI)
+# מפצל קוד — Claude Code Splitter
+כלי לפיצול פלטי קוד גדולים מ-Claude לקבצים נפרדים.
+**הרצה:** פתח `html_splitter_tool.html`.
